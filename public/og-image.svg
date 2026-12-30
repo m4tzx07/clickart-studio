@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06163d"/><stop offset="1" stop-color="#09265b"/></linearGradient><linearGradient id="blue" x2="1" y2="1"><stop stop-color="#35d4ff"/><stop offset="1" stop-color="#168bdc"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1080" cy="55" r="245" fill="#0b3470" opacity=".42"/><circle cx="70" cy="630" r="245" fill="#0b3470" opacity=".35"/>
+<path d="M0 125 C220 65 290 120 440 -30" fill="none" stroke="#20bfff" stroke-width="5" opacity=".8"/><path d="M790 680 C940 470 1040 520 1240 420" fill="none" stroke="#20bfff" stroke-width="5" opacity=".8"/>
+<path d="M0 0h170c-45 70-80 105-170 115z" fill="#b7ff00"/><path d="M1200 630h-180c60-65 115-100 180-112z" fill="#b7ff00"/>
+<g transform="translate(100 205)"><text x="0" y="150" font-family="Arial,sans-serif" font-size="142" font-weight="900" letter-spacing="-8" fill="#fff">Click</text><text x="360" y="150" font-family="Arial,sans-serif" font-size="142" font-weight="900" letter-spacing="-8" fill="#b7ff00">Art</text><text x="9" y="220" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="5" fill="#fff">ARTES VISUAIS COM PERSONALIDADE</text><path d="M12 255 Q230 215 540 246" fill="none" stroke="#b7ff00" stroke-width="12" stroke-linecap="round"/></g>
+<g transform="translate(810 135) rotate(-8 145 180)"><path d="M45 20 Q28 8 15 30 L15 365 Q15 395 45 375 L133 287 L190 400 Q202 425 226 410 L270 385 Q290 372 278 350 L221 245 L325 230 Q360 224 332 200Z" fill="none" stroke="url(#blue)" stroke-width="22" stroke-linejoin="round"/><path d="M45 45 L45 345 L137 252 L200 370 L244 348 L180 226 L315 208Z" fill="#fff"/></g>
+<g fill="#b7ff00"><rect x="850" y="82" width="24" height="90" rx="12" transform="rotate(-15 862 127)"/><rect x="780" y="115" width="24" height="90" rx="12" transform="rotate(-55 792 160)"/><rect x="755" y="195" width="24" height="90" rx="12" transform="rotate(-90 767 240)"/></g>
+<g fill="#fff" opacity=".9"><path d="M1045 105l10 24 24 10-24 10-10 24-10-24-24-10 24-10z"/><path d="M665 475l8 19 19 8-19 8-8 19-8-19-19-8 19-8z"/></g>
+</svg>

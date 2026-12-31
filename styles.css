@@ -9,3 +9,6 @@
 .footer-brand .brand-word{font-size:23px}
 .tiny-cursor{background-color:transparent;border-radius:0;flex-shrink:0}
 @media(max-width:850px){.brand img{width:35px;height:35px}.brand-word{font-size:25px}.footer-brand .brand-word{font-size:22px}}
+
+/* Oculta o selo flutuante da Lovable em todas as páginas. */
+#lovable-badge{display:none!important;visibility:hidden!important;pointer-events:none!important}
